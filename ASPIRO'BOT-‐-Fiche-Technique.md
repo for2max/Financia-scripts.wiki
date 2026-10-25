@@ -1,4 +1,4 @@
-# Aspiro'BOT — fiche technique administrateur
+# ASPIRO'BOT ‐ Fiche Technique
 
 > Documentation réservée à l'administration du serveur. Cette fiche décrit le fonctionnement actuellement défini dans les scripts Aspiro'BOT.
 
