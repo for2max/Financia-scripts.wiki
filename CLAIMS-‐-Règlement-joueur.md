@@ -46,9 +46,9 @@ Ce règlement explique les règles de bon usage des claims. Il complète le règ
 ## 7. Classes de fautes et sanctions
 
 - **Classe 1 :** rappel à l'ordre ou avertissement.
-- **Classe 2 :** avertissement formel ou suppression du claim concerné.
-- **Classe 3 :** avertissement final, retrait du claim ou exclusion temporaire.
-- **Classe 4 :** sanction lourde ou exclusion temporaire prolongée.
-- **Classe 5 :** exclusion temporaire prolongée ou définitive selon la gravité.
+- **Classe 2 :** avertissement formel et suppression du claim concerné.
+- **Classe 3 :** avertissement final et retrait du claim et/ou exclusion temporaire.
+- **Classe 4 :** Exclusion temporaire prolongée.
+- **Classe 5 :** exclusion temporaire prolongée ou définitive.
 
 Tout abus peut être traité par l'équipe selon le règlement général du serveur et la gravité de la situation. La sanction dépend notamment de l'intention, des conséquences et des éventuelles récidives.
