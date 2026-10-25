@@ -1,4 +1,4 @@
-# Claims - Guide joueur
+# CLAIMS - Documentation joueur
 
 ## À quoi sert un claim ?
 
