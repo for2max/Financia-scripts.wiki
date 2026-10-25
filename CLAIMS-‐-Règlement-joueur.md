@@ -1,6 +1,8 @@
 # Claims - Règlement joueur
 
-Ce règlement explique les règles de bon usage des claims. Il complète le règlement général du serveur ; en cas de contradiction, le règlement général et les consignes de l'équipe d'administration prévalent.
+Ce règlement explique les règles de bon usage des claims.
+
+Toute infraction au présent règlement pourra entraîner une sanction ainsi que la réparation du préjudice causé. La nature et la sévérité des sanctions sont laissées à l'appréciation de l'équipe de modération, conformément aux dispositions du règlement général du serveur.
 
 ## 1. Revendiquer un terrain
 
@@ -41,5 +43,3 @@ Ce règlement explique les règles de bon usage des claims. Il complète le règ
 - En cas de conflit, contactez les joueurs concernés calmement ou demandez l'aide de l'équipe d'administration.
 - Fournissez des informations utiles (coordonnées, nom du propriétaire, captures d'écran) et n'essayez pas de régler le problème par le grief ou le contournement des protections.
 - Les claims protégés par le serveur ne sont pas disponibles à la revendication par les joueurs.
-
-Toute infraction au présent règlement pourra entraîner une sanction ainsi que la réparation du préjudice causé. La nature et la sévérité des sanctions sont laissées à l'appréciation de l'équipe de modération, conformément aux dispositions du règlement général du serveur.
